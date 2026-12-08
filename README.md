@@ -1,5 +1,5 @@
-# YoutubeLiteCLient © 2026 KitFRKat9
-# Do not redistribute without credit
+**THIS PROJECT IS DISCONTINUED!**
+
 ################################
 #      YoutubeLiteClient       #
 
